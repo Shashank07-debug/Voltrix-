@@ -38,6 +38,7 @@ public class FileTreeContextAdvisor implements StreamAdvisor {
 
     private ChatClientRequest augmentRequestWithFileTree(ChatClientRequest request, Long projectId){
 
+
         List<Message> incomingMessages = request.prompt().getInstructions();
 
         Message systemMessage = incomingMessages.stream()
